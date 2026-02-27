@@ -45,8 +45,7 @@ Bank-Management/
 ### 1️⃣ Clone the Repository
 
 bash
-git clone https://github.com/your-username/Bank-Management.git
-cd Bank-Management
+https://github.com/Sshebaz/Bank-Management-main/tree/main
 
 ## 2️⃣ Run the Program
 -python main.py
